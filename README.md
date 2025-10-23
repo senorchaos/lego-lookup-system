@@ -42,7 +42,7 @@ The system generates professional Excel spreadsheets with:
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/lego-lookup-system.git
+git clone https://github.com/senorchaos/lego-lookup-system.git
 cd lego-lookup-system
 ```
 
