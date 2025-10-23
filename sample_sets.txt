@@ -1,0 +1,47 @@
+# Sample LEGO Set Numbers
+# Add your LEGO set numbers here, one per line
+# The script can handle various formats
+
+# Classic sets
+10698
+10696
+11013
+
+# Architecture series
+21054
+21056
+21058
+
+# Creator Expert / Icons
+10280
+10297
+10308
+
+# Star Wars sets
+75192
+75257
+75288
+
+# Technic sets
+42115
+42131
+42143
+
+# Harry Potter
+76405
+76389
+
+# Ideas sets
+21329
+21332
+21335
+
+# City sets
+60335
+60337
+
+# Format variations the script can handle:
+# 10280-1
+# Set 10280
+# LEGO 10280
+# Just the number: 10280

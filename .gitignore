@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# API Keys and Config
+config.json
+
+# Output Files
+lego_sets.xlsx
+lego_sets.csv
+*.xlsx
+*.csv
+
+# User Data
+sets_owned.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+{
+  "brickset": {
+    "api_key": "YOUR_BRICKSET_API_KEY_HERE"
+  },
+  "rebrickable": {
+    "api_key": "YOUR_REBRICKABLE_API_KEY_HERE"
+  },
+  "brickowl": {
+    "api_key": "YOUR_BRICKOWL_API_KEY_HERE"
+  }
+}
