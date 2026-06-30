@@ -233,10 +233,6 @@ Contributions welcome! Feel free to:
 - ⚠️ Always verify critical data independently
 - ℹ️ LEGO® is a trademark of the LEGO Group
 
-## 📝 License
-
-MIT License - See LICENSE file for details
-
 ## 🙏 Acknowledgments
 
 Data sources:
